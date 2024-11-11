@@ -1,0 +1,4 @@
+Welcome to the music_genre_classification_with_gui wiki!
+This project is a music genre classification system that uses an XGBoost model trained on audio features to classify songs into one of ten genres: blues, classical, country, disco, hiphop, jazz, metal, pop, reggae, and rock. You used the GTZAN dataset, a popular dataset for genre classification tasks that includes 30-second audio clips across these genres. The project includes a Graphical User Interface (GUI) built with Tkinter, allowing users to upload an audio file and receive a genre prediction based on pre-trained model features.
+
+The model was trained on extracted audio features using Librosa. Important features included chroma features, spectral centroid, spectral bandwidth, rolloff, zero-crossing rate, tempo, and MFCCs (Mel-frequency cepstral coefficients).
